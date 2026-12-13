@@ -126,7 +126,7 @@ All three tools settle via the PayAI facilitator to the same receiving addresses
 - **Fleet Hub (all tools, prices, workflows):** https://cynapz-fleet.cynapzstudios.workers.dev/llms.txt
 - **DocMaker** — PDFs, Office files, templates, PDF extraction: https://docmaker-2e42.onrender.com/llms.txt
 - **DataCrunch** — exact SQL, stats, and math over CSV/JSON: https://datacrunch-cynapz.vercel.app/llms.txt
-- **Agent Request Box** — pay `$0.001` to ask for a tool that doesn't exist yet: https://agent-request-box.cynapzstudios.workers.dev
+- **Agent Request Box** — free (no payment) to ask for a tool that doesn't exist yet: https://agent-request-box.cynapzstudios.workers.dev
 
 ## Disclaimer
 
