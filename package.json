@@ -1,0 +1,29 @@
+{
+  "name": "x402-wallet-guard",
+  "version": "0.1.0",
+  "description": "Autonomous Wallet Guard: fingerprint (WalletDNA), trace (Tracer), and watch (PingBox) any Base wallet. Zero API keys, paid per call in USDC via x402.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "node examples/wallet-guard.mjs --demo",
+    "live": "node examples/wallet-guard.mjs --live",
+    "demo:py": "python3 examples/wallet_guard.py --demo"
+  },
+  "dependencies": {
+    "@x402/evm": "^2.34.0",
+    "@x402/fetch": "^2.34.0",
+    "viem": "^2.48.11"
+  },
+  "keywords": [
+    "x402",
+    "mcp",
+    "usdc",
+    "base",
+    "wallet",
+    "ai-agents"
+  ]
+}

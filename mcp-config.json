@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "cynapz-fleet": {
+      "url": "https://cynapz-fleet.cynapzstudios.workers.dev/mcp"
+    },
+    "walletdna": {
+      "url": "https://walletdna.cynapzstudios.workers.dev/mcp"
+    },
+    "tracer": {
+      "url": "https://agent-tracer-plum.vercel.app/mcp"
+    },
+    "pingbox": {
+      "url": "https://pingbox.cynapzstudios.workers.dev/mcp"
+    }
+  }
+}
